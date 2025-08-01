@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Combinators</title>
+  <style>
+    div p {
+      color: blue;
+    }
+
+    ul > li {
+      color: green;
+    }
+
+    h2 + p {
+      color: red;
+    }
+
+    h2 ~ p {
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <div>
+    <section>
+      <p>This is a descendant of div (div p)</p>
+    </section>
+  </div>
+
+  <ul>
+    <li>This is a child of ul (ul > li)</li>
+    <li>Another direct child of ul</li>
+  </ul>
+
+  <h2>Heading (used for sibling)</h2>
+  <p>This is adjacent to h2 (h2 + p)</p>
+  <p>This is general sibling of h2 (h2 ~ p)</p>
+  <p>This is also a general sibling of h2</p>
+
+</body>
+</html>
